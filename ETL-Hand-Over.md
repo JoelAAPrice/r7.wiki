@@ -1,4 +1,4 @@
-# Welcome to the r7 wiki!
+# Welcome to the r7 ETL Hand Over wiki!
 This wiki page aims to provide relevant information needed to get up to speed on the Rugby7's project and hand over how data has been processed to make it available for analysis. 
 
 ## Programs used
