@@ -22,7 +22,12 @@ You can access Jupyter Notebook by downloading anaconda below.
 
 ## Things to consider when loading
 1. Don't forget to change the DB credentials found in all Jupyter Scripts to match your own.
+`# Set up the database connection wiht Psycopg2
+db = psycopg2.connect(dbname='Rugby', user='postgres', host='localhost', password='password')
+cursor=db.cursor()
 
+# Set up a database connection using sqlalchemy
+engine = create_engine('postgres://postgres:password@localhost:5432/Rugby')`
 2. Make sure changes in table structures are made aware by running the second cell of code for the XML tables.
 
 
