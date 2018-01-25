@@ -14,19 +14,20 @@ You can access Jupyter Notebook by downloading anaconda below.
 [Download Anaconda here ](https://www.anaconda.com/download/)
 
 ## Instructions
-1. Start by running the Jupyter Scripts found in _5_data_loading. These scripts will extract data into CSV files and the more difficult tables into XML files which once processed need to be moved to their represented folders (i.e. match, matchwithtimeline, playerprofile, playerprofileswitestbreakdown).
+1. Pull git repo to make code local to your machine.
 
-2. Next you will need to run the Jupyter Scripts in match, matchwithtimeline, playerprofile, playerprofileswitestbreakdown. This will convert all XML files into CSV. 
+2. Contact oliver.cochrane@capgemini.com to make data available to you. 
 
-3. Once all CSV files have been produced move them to _6_data_clean. 
+3. Start by running the Jupyter Scripts in order, found in _2_data_loading. These Jupyter Scripts will extract data into CSV files.
 
-4. With all CSV files now available in _6_data_clean you can run the Jupyter Scripts _000_loading_data_into_psql. This load all CSV files from _6_data_clean into your local DB (PgAdmin). 
+4. Once all Jupyter Scripts have ran successfully, manually remove all XML files from _2_data_loading.
+These XML files are used in Jobs: 19, 20, 21, 22 and shouldn't be removed until these have successfully ran.
 
-5. Once you have ran this process and it all works, make the Jupyter Scripts _000_loading_data_into_psql and the CSV files from _6_data_clean available to rest of your team (Analysis's). 
+5. With all CSV files now available in _3_data_clean you can run the Jupyter Scripts _23_loading_data_into_psql. This load all CSV files from _3_data_clean into your local DB (PgAdmin).  
 
 ## Things to consider when loading
 1. Don't forget to change the DB credentials found in all Jupyter Scripts to match your own.
-This usually the **dbname='Rugby'** & **password='password'**. Which also need to be changed in **engine = create_engine('postgres://postgres:password@localhost:5432/Rugby')**
+Change the **dbname='Rugby'** & **password='password'**. Which also need to be changed in **engine = create_engine('postgres://postgres:password@localhost:5432/Rugby')**
 
 2. Make sure changes in table structures are made aware by running the second cell of code for the XML tables.
 This will highlight all the levels of the XML file which will allow you to correctly change the code in the first cell.
